@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Task Planner</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="todo-container">
+        <div class="header-controls">
+            <span class="app-tag">Productivity</span>
+            <button id="theme-toggle" title="Toggle Theme">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+        </div>
+
+        <h2><i class="fa-solid fa-circle-check"></i> Task Manager</h2>
+        
+        <div class="input-section">
+            <div class="input-wrapper">
+                <i class="fa-solid fa-pen-clip input-icon"></i>
+                <input type="text" id="task-input" placeholder="What's on your mind today?" autocomplete="off">
+            </div>
+            <button id="add-btn">
+                <span>Add Task</span>
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </div>
+
+        <div class="task-stats">
+            <span id="task-count">0 tasks pending</span>
+            <button id="clear-all-btn" class="clear-all-btn">Clear All</button>
+        </div>
+
+        <ul id="task-list">
+            </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
